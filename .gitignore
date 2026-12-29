@@ -5,3 +5,6 @@
 __pycache__/
 .venv/
 big.jsonl
+*.pt
+data/*.parquet
+data/*.csv
