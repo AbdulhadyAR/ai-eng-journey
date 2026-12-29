@@ -8,3 +8,4 @@ big.jsonl
 *.pt
 data/*.parquet
 data/*.csv
+data/
